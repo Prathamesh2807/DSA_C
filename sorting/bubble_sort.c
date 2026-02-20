@@ -18,6 +18,7 @@ void bubblesort(int arr[] , int n){
         }
     }
 }
+
 int main(){
     int arr[] = {12,54,65,7,23,9} ;
     int n = sizeof(arr)/sizeof(int) ;
@@ -25,4 +26,5 @@ int main(){
     bubblesort(arr,n);    // funct to sort the array
     printarray(arr,n);    // array after sorting
     return 0;
+    
 }

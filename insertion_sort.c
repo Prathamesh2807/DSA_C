@@ -10,8 +10,7 @@ void insertionSort(int* arr , int n){
         int j = i-1 ;
         int key = arr[i] ;
 
-
-        while ( (arr[j] > key)   &&   (j>=0) ){
+        while( (arr[j] > key)&&(j>=0) ){
             arr[j+1] = arr[j] ;
             j-- ;
         }
@@ -19,7 +18,7 @@ void insertionSort(int* arr , int n){
     }
 }
 int main(){
-    int arr[] = {12,54,65,7,23,9};
+    int arr[] = {12,54,65,7,23};
     int size = sizeof(arr) / sizeof(int) ;
     printarray(arr,size);                   //print the array
     insertionSort(arr,size);                //sort the array
